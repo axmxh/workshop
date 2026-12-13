@@ -1,6 +1,6 @@
 import React from "react";
 import { Link } from "@reach/router";
-import * as dayjs from "dayjs";
+import dayjs from "dayjs";
 // import history from "../../history";
 import date from "../../images/date.png";
 import love from "../../images/love.png";
